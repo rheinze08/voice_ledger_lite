@@ -31,7 +31,7 @@ permissions:
 
 jobs:
   build-apk:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, local]
 
     steps:
       - name: Check out repository
